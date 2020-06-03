@@ -1,9 +1,7 @@
 Welcome to the Box25 - A To-Do List App with a focus on the use of the Pomodoro Technique! 
 
-#What is Box25?
-
+# What is Box25?
 ***
-
 Box 25 is an app focused on improving productivity by using the Pomodoro technique. The app uses a simple UI with a reward system to improve the user's habits. Every time the user completes a Pomodoro, they are rewarded with a photo on an adorable animal of their choice! 
 
 The app will allow the user to review their productivity over the period of use by providing statistics. 
