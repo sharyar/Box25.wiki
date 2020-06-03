@@ -20,8 +20,8 @@
 | US 01.08.01   | As a user, I want to be alerted when the Pomodoro timer ends with vibration or alarm depending on user settings | Pending |
 | US 01.09.01   | As a user, I want to cancel a Pomodoro timer | Pending |
 | US 01.10.01   | As a user, I want to set the length of time for a Pomodoro and the break periods | Pending |
-| US 01.11.01   | As a user, I want to set the number of Pomodoros to complete before the larger break is started | Pending |
-
+| US 01.11.01   | As a user, I want to set the number of Pomodoros to complete before the larger break is started | Pending |  
+  
 
 ## 2. Categorization
 | US Code | User Story  | Status |
@@ -29,7 +29,22 @@
 | US 02.01.01   | As a user, I want to add a custom tag to my task | Pending |
 | US 02.02.01   | As a user, I want to remove a custom tag from my task | Pending |
 | US 02.03.01   | As a user, I want to view tasks categorized with a specific tag | Pending |
-| US 02.01.01   | As a user, I want to create custom tags | Pending |
-| US 02.01.01   | As a user, I want to delete custom tags | Pending |
-| US 02.01.01   | As a user, I want to see an overview of the number of completed and pending tasks for a specific tag  | Pending |
-| US 02.01.01   | As a user, I want to edit a custom tag | Pending |
+| US 02.04.01   | As a user, I want to create custom tags | Pending |
+| US 02.05.01   | As a user, I want to delete custom tags | Pending |
+| US 02.06.01   | As a user, I want to see an overview of the number of completed and pending tasks for a specific tag  | Pending |
+| US 02.07.01   | As a user, I want to edit a custom tag | Pending |
+
+## 3. Offline Behaviour
+| US Code | User Story  | Status |
+| ------------- | ------------- | ------- |
+| US 03.01.01   | As a user, I want to see tasks that I have created while offline | Pending |
+| US 03.02.01   | As a user, I want to create new tasks while offline | Pending |
+| US 03.03.01   | As a user, I want to see my tasks syncing with the cloud when online so they are present on other instances of the app when I am logged in | Pending |
+
+## 4. Statistics
+| US Code | User Story  | Status |
+| ------------- | ------------- | ------- |
+| US 04.01.01   | As a user, I want to see statistics about my tasks for a specific period of time | Pending |
+| US 04.01.02   | The statistics should include tasks pending, tasks completed and Pomodoro's required | Pending |
+| US 04.02.01   | As a user, I want to create new tasks while offline | Pending |
+| US 04.03.01   | As a user, I want to see my tasks syncing with the cloud when online so they are present on other instances of the app when I am logged in | Pending |
