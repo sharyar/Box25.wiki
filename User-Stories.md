@@ -46,5 +46,29 @@
 | ------------- | ------------- | ------- |
 | US 04.01.01   | As a user, I want to see statistics about my tasks for a specific period of time | Pending |
 | US 04.01.02   | The statistics should include tasks pending, tasks completed and Pomodoro's required | Pending |
-| US 04.02.01   | As a user, I want to create new tasks while offline | Pending |
-| US 04.03.01   | As a user, I want to see my tasks syncing with the cloud when online so they are present on other instances of the app when I am logged in | Pending |
+
+
+## 5. Rewards
+| US Code | User Story  | Status |
+| ------------- | ------------- | ------- |
+| US 05.01.01   | As a user, I want to receive an image as a reward for completing a Pomodoro | Pending |
+| US 05.02.01   | As a user, I want to be select the image category to be used for rewards (Dogs, Cats, Pandas, Puppies, Otters) | Pending |
+| US 05.03.01   | As a user, I want to receive an image as a dis-incentive for canceling a Pomodoro in the middle | Pending |
+
+## 6. Alerts
+| US Code | User Story  | Status |
+| ------------- | ------------- | ------- |
+| US 06.01.01   | As a user, I want to receive a notification when a pre-scheduled task is due | Pending |
+| US 06.02.01   | As a user, I want to receive a notification when a Pomodoro is completed | Pending 
+| US 06.02.02   | As a user, I want to receive an audible signal and/or vibration when a Pomodoro is completed| Pending 
+
+## 7. User Profile
+| US Code | User Story  | Status |
+| ------------- | ------------- | ------- |
+| US 07.01.01   | As a user, I want to create a profile via my email address, Gmail, Facebook, Apple ID, Twitter | Pending |
+| US 07.01.01   | As a user, I want to delete my profile | Pending |
+| US 07.01.01   | As a user, I want to use the functionality of the app as a guest with local storage | Pending |
+| US 07.01.01   | As a user, I want to update details of my profile | Pending |
+| US 07.01.01   | As a user, I want to add a profile photo or avatar to my profile | Pending |
+| US 07.01.01   | As a user, I want to reset my password if required | Pending |
+| US 07.01.01   | As a user, I want to receive an email when I signup  | Pending |
